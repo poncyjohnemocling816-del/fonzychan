@@ -1,0 +1,10 @@
+asset,path,description
+atlas.jpg,assets/img/heroes/atlas.jpg,Atlas hero artwork
+aurelia.jpg,assets/img/heroes/aurelia.jpg,Aurelia hero artwork
+darius.jpg,assets/img/heroes/darius.jpg,Darius hero artwork
+kagurae.jpg,assets/img/heroes/kagurae.jpg,Kagurae hero artwork
+seraphine.jpg,assets/img/heroes/seraphine.jpg,Seraphine hero artwork
+zenaro.jpg,assets/img/heroes/zenaro.jpg,Zenaro hero artwork
+aether-legends-trailer.mp4,assets/video/aether-legends-trailer.mp4,Supplied trailer video
+aether-legends-standalone.html,source/standalone/aether-legends-standalone.html,Self-contained HTML build
+aether-legends-v3-fixed.zip,source/original-v3-archive/aether-legends-v3-fixed.zip,Original supplied v3 archive backup
